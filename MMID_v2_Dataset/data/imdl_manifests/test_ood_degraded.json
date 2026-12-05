@@ -1,0 +1,42 @@
+[
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000010.jpg",
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/masks/binary/mmid2_000010.png"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000012.jpg",
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/masks/binary/mmid2_000012.png"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000020.jpg",
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/masks/binary/mmid2_000020.png"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000036.jpg",
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/masks/binary/mmid2_000036.png"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000042.jpg",
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/masks/binary/mmid2_000042.png"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000049.jpg",
+    "Negative"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000063.jpg",
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/masks/binary/mmid2_000063.png"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000064.jpg",
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/masks/binary/mmid2_000064.png"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000065.jpg",
+    "Negative"
+  ],
+  [
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/images/degraded/mmid2_000076.jpg",
+    "C:/Users/duavi/Downloads/Forgery Major/MMID_v2_Dataset/data/masks/binary/mmid2_000076.png"
+  ]
+]

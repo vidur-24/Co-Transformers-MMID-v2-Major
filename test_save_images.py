@@ -214,10 +214,16 @@ def main(args, model_args):
     chkpt_dir = args.checkpoint_path
     print(chkpt_dir)
 
-    print("Loading checkpoint: %s" % chkpt_dir)
-    ckpt = os.path.join(args.checkpoint_path, chkpt_dir)
-    ckpt = torch.load(ckpt, map_location=args.device, weights_only=False)
-    model.module.load_state_dict(ckpt['model'])            
+    if os.path.isdir(chkpt_dir):
+        chkpt_files = [f for f in os.listdir(chkpt_dir) if f.endswith('.pth')]
+        ckpt_file = os.path.join(chkpt_dir, chkpt_files[0]) if chkpt_files else chkpt_dir
+    else:
+        ckpt_file = chkpt_dir
+    print("Loading checkpoint from: %s" % ckpt_file)
+    ckpt = torch.load(ckpt_file, map_location=args.device, weights_only=False)
+    state_dict = ckpt['model'] if 'model' in ckpt else ckpt
+    cleaned_state_dict = { (k[7:] if k.startswith('module.') else k): v for k, v in state_dict.items() }
+    model_without_ddp.load_state_dict(cleaned_state_dict, strict=False)            
     test_stats = inference_and_save_one_epoch(
                 model=model,
                 data_loader=dataloader_test,

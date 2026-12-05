@@ -1,0 +1,190 @@
+# MMID-v2 Automated Dataset Builder Configuration
+# Strictly isolated inside MMID_v2_Dataset/
+
+project:
+  name: "MMID-v2"
+  version: "2.0"
+  random_seed: 20260401
+
+paths:
+  # All paths resolved relative to MMID_v2_Dataset/ unless prefixed with read_only_sources
+  cache_dir: "cache"
+  sources_raw_dir: "cache/sources_raw"
+  sources_index_path: "cache/sources_index.json"
+  objects_cache_dir: "cache/objects_cache"
+  objects_index_path: "cache/objects_index.json"
+  sam_masks_dir: "cache/sam_masks"             # Phase 2 Colab SAM output hook
+  ai_inpaint_dir: "cache/ai_inpaint"           # Phase 2 Colab LaMa/SD output hook
+  synth_staging_dir: "cache/synth_staging"
+  staging_manifest_path: "cache/synth_staging/staging_manifest.json"
+  qa_passed_manifest_path: "cache/synth_staging/qa_passed_manifest.json"
+
+  data_dir: "data"
+  clean_images_dir: "data/images/clean"
+  degraded_images_dir: "data/images/degraded"
+  binary_masks_dir: "data/masks/binary"
+  multiclass_masks_dir: "data/masks/multiclass_latest"
+  step_masks_dir: "data/masks/steps"
+  edges_composite_dir: "data/masks/edges/composite"
+  edges_steps_dir: "data/masks/edges/steps"
+  qa_sheets_dir: "data/qa_sheets"
+  annotations_dir: "data/annotations"
+  dataset_manifest_path: "data/annotations/dataset_manifest.json"
+  qa_report_path: "data/annotations/qa_report.json"
+  imdl_manifests_dir: "data/imdl_manifests"
+
+read_only_sources:
+  # Existing workspace sources (strictly READ-ONLY)
+  columbia_json: "../datasets/Columbia.json"
+  coverage_json: "../datasets/coverage.json"
+  # Automatic Colab / standalone fallback parquets (writes strictly to cache/sources_raw/)
+  columbia_parquet: "https://huggingface.co/datasets/ThaneJoss/Columbia/resolve/main/columbia/parquet/full-00000-of-00001.parquet"
+  coverage_parquet: "https://huggingface.co/datasets/ThaneJoss/COVERAGE/resolve/main/coverage/parquet/full-00000-of-00001.parquet"
+
+coco_fetch:
+  dataset_name: "ariG23498/coco2017"
+  config: "default"
+  split: "validation"
+  fallback_split: "train"
+  min_image_dim: 320
+  min_valid_polygons: 2
+  rows_batch_size: 40
+  max_scan_rows: 5000
+
+profiles:
+  pilot:
+    total_images: 80
+    coco_fetch_count: 60
+    max_sources_per_domain_objects: 60
+    qa_sheets_max_count: 80   # Generate QA sheets for all pilot samples
+  production:
+    total_images: 6000
+    coco_fetch_count: 2500
+    max_sources_per_domain_objects: 2500
+    qa_sheets_max_count: 250
+
+domains:
+  - "coco_2017"
+  - "columbia_au"
+  - "coverage_au"
+
+# Cardinality distribution (sum = 1.0)
+cardinality_weights:
+  0: 0.25   # 0-edit authentic controls
+  1: 0.25   # 1-edit
+  2: 0.30   # 2-edit
+  3: 0.125  # 3-edit
+  4: 0.075  # 4-edit (3-4 edits = 20%)
+
+# Fraction of multi-edit (>=2) images forced to have overlapping sequential edits
+multi_edit_overlap_ratio: 0.40
+
+# Manipulation class IDs (0 is pristine)
+class_ids:
+  pristine: 0
+  splicing: 1
+  copy_move: 2
+  removal: 3
+  color_edit: 4
+
+# RGB color palette embedded into indexed PNGs in masks/multiclass_latest/
+# Preserves exact class IDs (0-4) via PIL.Image.open() while remaining vividly visible in viewers
+multiclass_palette:
+  0: [0, 0, 0]        # pristine (black)
+  1: [255, 65, 65]    # splicing (red)
+  2: [60, 225, 95]    # copy_move (green)
+  3: [60, 160, 255]   # removal (blue)
+  4: [255, 210, 40]   # color_edit (amber/yellow)
+
+manipulation_weights:
+  splicing: 0.28
+  copy_move: 0.24
+  removal: 0.24
+  color_edit: 0.24
+
+# Scale stratification tiers at native resolution
+scale_tiers:
+  min_dim_px: 12
+  min_area_ratio: 0.0005
+  max_area_ratio: 0.55
+  bounds:
+    micro: [0.0005, 0.005]
+    small: [0.005, 0.02]
+    medium: [0.02, 0.10]
+    large: [0.10, 0.55]
+  target_weights:
+    micro: 0.25
+    small: 0.30
+    medium: 0.30
+    large: 0.15
+
+# Color edit perceptual CIELAB delta-E gatekeeper
+color_edit:
+  pixel_threshold_tau: 4.0
+  min_mean_delta_e: 10.0
+  max_retries: 4
+
+# Copy-move mask convention for binary/IMDL-BenCo composite mask
+copy_move:
+  binary_mask_mode: "target_only"  # Separate source & target masks always saved in masks/steps/ with pair_id
+
+# Scale-aware ground-truth boundary edge extraction
+edges:
+  mode: "morphological_gradient"   # dilate(M) - erode(M)
+  scale_kernels:
+    micro: 3     # 3x3 cross (1-2 px thin edge so micro objects keep interior pixels)
+    small: 3     # 3x3 ellipse (~2 px)
+    medium: 3    # 3x3 rect (~2 px)
+    large: 5     # 5x5 cross (~3 px)
+
+# Phase 2 Colab GPU AI inpainting cache & live integration
+ai_inpaint:
+  index_path: "cache/ai_inpaint/ai_inpaint_index.json"
+  use_cached_if_available: true
+  mechanisms: ["lama", "sd_inpaint"]
+
+# Splicing/removal/color mechanisms split into in-domain vs OOD
+mechanisms:
+  in_domain:
+    splicing: ["poisson_blend", "alpha_feather"]
+    copy_move: ["shift_only", "shift_rot", "shift_scale"]
+    removal: ["cv2_telea"]
+    color_edit: ["hue", "saturation", "brightness_gamma"]
+  ood:
+    splicing: ["hard_paste", "poisson_blend"]
+    copy_move: ["flip_rot", "shift_rot"]
+    removal: ["cv2_ns"]
+    color_edit: ["lab_tint", "hue"]
+
+# Held-out OOD cohort configuration (guarantees zero scene/camera/mechanism leakage)
+ood_holdout:
+  target_fraction: 0.125
+  columbia_ood_cameras: ["nikond70", "kodakdcs330"]
+  num_in_domain_shards: 10
+  num_ood_shards: 2
+
+# Identical benign global post-processing applied equally across 0-edit and tampered images
+global_postproc:
+  options:
+    - name: "none_lossless"
+      weight: 0.50
+    - name: "jpeg_q94"
+      weight: 0.20
+    - name: "jpeg_q91"
+      weight: 0.15
+    - name: "gamma_subtle"
+      weight: 0.15
+
+# Degraded wild-mirror settings (applied identically across authentic & tampered)
+degraded_mirror:
+  jpeg_quality_range: [65, 88]
+  resize_scale_range: [0.62, 0.88]
+  blur_prob: 0.45
+  noise_prob: 0.45
+  noise_sigma_range: [1.5, 4.5]
+
+# In-domain split ratios (after OOD connected components are placed in test_ood)
+in_domain_split_ratios:
+  train: 0.72
+  val: 0.14
+  test_in_domain: 0.14

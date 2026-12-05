@@ -260,7 +260,9 @@ def main(args, model_args):
             print("Loading checkpoint: %s" % chkpt_dir)
             ckpt = os.path.join(args.checkpoint_path, chkpt_dir)
             ckpt = torch.load(ckpt, map_location=args.device, weights_only=False)
-            model.module.load_state_dict(ckpt['model'])     
+            state_dict = ckpt['model'] if 'model' in ckpt else ckpt
+            cleaned_state_dict = { (k[7:] if k.startswith('module.') else k): v for k, v in state_dict.items() }
+            model_without_ddp.load_state_dict(cleaned_state_dict, strict=False)     
             
             for dataset_name, dataloader_test in dataset_dict.items():
                 print("Testing on dataset: %s" % dataset_name)

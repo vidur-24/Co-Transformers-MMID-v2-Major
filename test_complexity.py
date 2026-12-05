@@ -148,7 +148,9 @@ def main(args, model_args):
                 if isinstance(data_dict[key], torch.Tensor):
                     data_dict[key] = data_dict[key].to(device)
             data_list = []
-            for key in forward_para_list.keys():
+            for key, param in forward_para_list.items():
+                if param.kind in (inspect.Parameter.VAR_KEYWORD, inspect.Parameter.VAR_POSITIONAL):
+                    continue
                 if key in data_dict:
                     data_list.append(data_dict[key])
                 else:

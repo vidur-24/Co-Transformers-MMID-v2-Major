@@ -1,0 +1,5935 @@
+{
+  "dataset": "MMID-v2",
+  "version": "2.0",
+  "total_images": 80,
+  "connected_components": 44,
+  "leakage_verification": {
+    "source_id_overlap_count": 0,
+    "source_group_id_overlap_count": 0,
+    "pairwise_checks": {
+      "train_vs_val": 0,
+      "train_vs_test_in_domain": 0,
+      "train_vs_test_ood": 0,
+      "val_vs_test_in_domain": 0,
+      "val_vs_test_ood": 0,
+      "test_in_domain_vs_test_ood": 0
+    },
+    "status": "PASS_ZERO_LEAKAGE"
+  },
+  "splits": {
+    "train": {
+      "total": 50,
+      "authentic_0_edit": 16,
+      "tampered": 34,
+      "overlap_samples": 10,
+      "domains": {
+        "columbia_au": 16,
+        "coverage_au": 18,
+        "coco_2017": 16
+      }
+    },
+    "val": {
+      "total": 10,
+      "authentic_0_edit": 1,
+      "tampered": 9,
+      "overlap_samples": 3,
+      "domains": {
+        "coverage_au": 2,
+        "coco_2017": 4,
+        "columbia_au": 4
+      }
+    },
+    "test_in_domain": {
+      "total": 10,
+      "authentic_0_edit": 1,
+      "tampered": 9,
+      "overlap_samples": 1,
+      "domains": {
+        "coverage_au": 3,
+        "coco_2017": 4,
+        "columbia_au": 3
+      }
+    },
+    "test_ood": {
+      "total": 10,
+      "authentic_0_edit": 2,
+      "tampered": 8,
+      "overlap_samples": 2,
+      "domains": {
+        "coco_2017": 4,
+        "coverage_au": 3,
+        "columbia_au": 3
+      }
+    }
+  },
+  "samples": [
+    {
+      "image_id": "mmid2_000000",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000000.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000000.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000000.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000000.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000000.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000000.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canong3",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canong3_02_sub_02"
+      ],
+      "base_group_ids": [
+        "columbia_canong3_02"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000001",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000001.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000001.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000001.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000001.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000001.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000001.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_35",
+        "coco_val_00033"
+      ],
+      "base_group_ids": [
+        "coverage_35",
+        "coco_val_00033"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "gamma_1.02"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000001_s1_splicing.png",
+          "area_px": 1760,
+          "area_ratio": 0.002543,
+          "bbox": [
+            179,
+            529,
+            73,
+            32
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00033",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000001_s1_splicing.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000002",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000002.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000002.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000002.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000002.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000002.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000002.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canong3",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canong3_08_sub_03"
+      ],
+      "base_group_ids": [
+        "columbia_canong3_08"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_rot",
+          "pair_id": "mmid2_000002_cm_s1",
+          "transform": {
+            "dx": 582,
+            "dy": -96,
+            "angle_deg": -18.33,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000002_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000002_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000002_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000002_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000002_s1_copy_move_src.png",
+              "area_px": 4705,
+              "area_ratio": 0.006797,
+              "bbox": [
+                68,
+                702,
+                82,
+                75
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000002_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000002_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000002_s1_copy_move_tgt.png",
+              "area_px": 4517,
+              "area_ratio": 0.006525,
+              "bbox": [
+                650,
+                606,
+                82,
+                75
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000002_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            68,
+            702,
+            82,
+            75
+          ],
+          "target_bbox": [
+            650,
+            606,
+            82,
+            75
+          ],
+          "area_px": 4517,
+          "area_ratio": 0.006525,
+          "bbox": [
+            650,
+            606,
+            82,
+            75
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000002_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000002_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000002_s1_copy_move_tgt.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000003",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000003.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000003.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000003.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000003.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000003.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000003.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_19"
+      ],
+      "base_group_ids": [
+        "coverage_19"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000004",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000004.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000004.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000004.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000004.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000004.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000004.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00056"
+      ],
+      "base_group_ids": [
+        "coco_val_00056"
+      ],
+      "resolution": [
+        640,
+        427
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000005",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000005.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000005.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000005.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000005.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000005.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000005.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00026",
+        "coco_val_00015"
+      ],
+      "base_group_ids": [
+        "coco_val_00026",
+        "coco_val_00015"
+      ],
+      "resolution": [
+        640,
+        484
+      ],
+      "num_edits": 3,
+      "has_overlap": true,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_rot",
+          "pair_id": "mmid2_000005_cm_s1",
+          "transform": {
+            "dx": -235,
+            "dy": -107,
+            "angle_deg": 7.12,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000005_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000005_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000005_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000005_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000005_s1_copy_move_src.png",
+              "area_px": 3929,
+              "area_ratio": 0.012684,
+              "bbox": [
+                555,
+                344,
+                85,
+                111
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000005_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000005_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000005_s1_copy_move_tgt.png",
+              "area_px": 3803,
+              "area_ratio": 0.012277,
+              "bbox": [
+                320,
+                237,
+                81,
+                111
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000005_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            555,
+            344,
+            85,
+            111
+          ],
+          "target_bbox": [
+            320,
+            237,
+            81,
+            111
+          ],
+          "area_px": 3803,
+          "area_ratio": 0.012277,
+          "bbox": [
+            320,
+            237,
+            81,
+            111
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000005_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000005_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000005_s1_copy_move_tgt.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000005_s2_splicing.png",
+          "area_px": 2203,
+          "area_ratio": 0.007112,
+          "bbox": [
+            369,
+            205,
+            57,
+            104
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            1
+          ],
+          "donor_source_id": "coco_val_00015",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000005_s2_splicing.png"
+        },
+        {
+          "step": 3,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000005_s3_splicing.png",
+          "area_px": 18191,
+          "area_ratio": 0.058726,
+          "bbox": [
+            44,
+            61,
+            162,
+            299
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00015",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000005_s3_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000006",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000006.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000006.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000006.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000006.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000006.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000006.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00048",
+        "coco_val_00016"
+      ],
+      "base_group_ids": [
+        "coco_val_00048",
+        "coco_val_00016"
+      ],
+      "resolution": [
+        640,
+        428
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_only",
+          "pair_id": "mmid2_000006_cm_s1",
+          "transform": {
+            "dx": 199,
+            "dy": -64,
+            "angle_deg": 0.0,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000006_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000006_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000006_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000006_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000006_s1_copy_move_src.png",
+              "area_px": 928,
+              "area_ratio": 0.003388,
+              "bbox": [
+                305,
+                228,
+                34,
+                31
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000006_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000006_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000006_s1_copy_move_tgt.png",
+              "area_px": 928,
+              "area_ratio": 0.003388,
+              "bbox": [
+                504,
+                164,
+                34,
+                31
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000006_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            305,
+            228,
+            34,
+            31
+          ],
+          "target_bbox": [
+            504,
+            164,
+            34,
+            31
+          ],
+          "area_px": 928,
+          "area_ratio": 0.003388,
+          "bbox": [
+            504,
+            164,
+            34,
+            31
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000006_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000006_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000006_s1_copy_move_tgt.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000006_s2_splicing.png",
+          "area_px": 11151,
+          "area_ratio": 0.040709,
+          "bbox": [
+            171,
+            17,
+            217,
+            145
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00016",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000006_s2_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000007",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000007.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000007.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000007.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000007.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000007.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000007.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_14_sub_02"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_14"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000007_s1_removal.png",
+          "area_px": 52389,
+          "area_ratio": 0.075682,
+          "bbox": [
+            0,
+            241,
+            832,
+            151
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000007_s1_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000008",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000008.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000008.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000008.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000008.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000008.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000008.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00060",
+        "coco_val_00018"
+      ],
+      "base_group_ids": [
+        "coco_val_00060",
+        "coco_val_00018"
+      ],
+      "resolution": [
+        640,
+        480
+      ],
+      "num_edits": 3,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000008_s1_splicing.png",
+          "area_px": 9301,
+          "area_ratio": 0.030277,
+          "bbox": [
+            31,
+            36,
+            106,
+            205
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00018",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000008_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000008_s2_removal.png",
+          "area_px": 6670,
+          "area_ratio": 0.021712,
+          "bbox": [
+            538,
+            48,
+            69,
+            125
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000008_s2_removal.png"
+        },
+        {
+          "step": 3,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000008_s3_removal.png",
+          "area_px": 2016,
+          "area_ratio": 0.006562,
+          "bbox": [
+            283,
+            0,
+            70,
+            39
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000008_s3_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000009",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000009.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000009.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000009.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000009.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000009.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000009.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_42",
+        "coco_val_00020",
+        "coco_val_00031"
+      ],
+      "base_group_ids": [
+        "coverage_42",
+        "coco_val_00020",
+        "coco_val_00031"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000009_s1_splicing.png",
+          "area_px": 47165,
+          "area_ratio": 0.068135,
+          "bbox": [
+            91,
+            464,
+            512,
+            304
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00020",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000009_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000009_s2_splicing.png",
+          "area_px": 7131,
+          "area_ratio": 0.010302,
+          "bbox": [
+            529,
+            67,
+            84,
+            159
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00031",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000009_s2_splicing.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000010",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000010.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000010.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000010.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000010.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000010.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000010.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": true,
+      "base_source_ids": [
+        "coverage_12",
+        "coco_val_00002"
+      ],
+      "base_group_ids": [
+        "coverage_12",
+        "coco_val_00002"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 4,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_flip_rot",
+          "pair_id": "mmid2_000010_cm_s1",
+          "transform": {
+            "dx": -315,
+            "dy": -22,
+            "angle_deg": -12.47,
+            "scale": 1.0,
+            "flipped": true
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000010_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000010_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000010_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000010_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000010_s1_copy_move_src.png",
+              "area_px": 85641,
+              "area_ratio": 0.123719,
+              "bbox": [
+                415,
+                182,
+                223,
+                530
+              ],
+              "scale_tier": "large",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000010_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000010_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000010_s1_copy_move_tgt.png",
+              "area_px": 76921,
+              "area_ratio": 0.111122,
+              "bbox": [
+                100,
+                160,
+                223,
+                526
+              ],
+              "scale_tier": "large",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000010_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            415,
+            182,
+            223,
+            530
+          ],
+          "target_bbox": [
+            100,
+            160,
+            223,
+            526
+          ],
+          "area_px": 76921,
+          "area_ratio": 0.111122,
+          "bbox": [
+            100,
+            160,
+            223,
+            526
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000010_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000010_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000010_s1_copy_move_tgt.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000010_s2_splicing.png",
+          "area_px": 714,
+          "area_ratio": 0.001031,
+          "bbox": [
+            368,
+            694,
+            30,
+            30
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00002",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000010_s2_splicing.png"
+        },
+        {
+          "step": 3,
+          "type": "removal",
+          "mechanism": "sd_inpaint",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000010_s3_removal.png",
+          "area_px": 2169,
+          "area_ratio": 0.003133,
+          "bbox": [
+            324,
+            561,
+            58,
+            49
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000010_s3_removal.png"
+        },
+        {
+          "step": 4,
+          "type": "color_edit",
+          "mechanism": "color_lab_tint",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000010_s4_color_edit.png",
+          "area_px": 11237,
+          "area_ratio": 0.016233,
+          "bbox": [
+            41,
+            738,
+            172,
+            71
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edit_kind": "lab_tint",
+          "mean_delta_E": 40.39,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000010_s4_color_edit.png"
+        }
+      ],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000011",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000011.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000011.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000011.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000011.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000011.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000011.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00022"
+      ],
+      "base_group_ids": [
+        "coco_val_00022"
+      ],
+      "resolution": [
+        640,
+        427
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000011_s1_color_edit.png",
+          "area_px": 27943,
+          "area_ratio": 0.10225,
+          "bbox": [
+            69,
+            111,
+            149,
+            249
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 14.6,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000011_s1_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000012",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000012.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000012.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000012.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000012.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000012.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000012.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": true,
+      "base_source_ids": [
+        "coco_val_00002",
+        "coco_val_00005",
+        "coco_val_00000"
+      ],
+      "base_group_ids": [
+        "coco_val_00002",
+        "coco_val_00005",
+        "coco_val_00000"
+      ],
+      "resolution": [
+        612,
+        612
+      ],
+      "num_edits": 3,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000012_s1_splicing.png",
+          "area_px": 10229,
+          "area_ratio": 0.027311,
+          "bbox": [
+            71,
+            257,
+            119,
+            161
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00005",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000012_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "hard_paste",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000012_s2_splicing.png",
+          "area_px": 3411,
+          "area_ratio": 0.009107,
+          "bbox": [
+            266,
+            357,
+            76,
+            214
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00000",
+          "blending_mode": "hard",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000012_s2_splicing.png"
+        },
+        {
+          "step": 3,
+          "type": "splicing",
+          "mechanism": "hard_paste",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000012_s3_splicing.png",
+          "area_px": 15405,
+          "area_ratio": 0.04113,
+          "bbox": [
+            159,
+            109,
+            408,
+            128
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00000",
+          "blending_mode": "hard",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000012_s3_splicing.png"
+        }
+      ],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000013",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000013.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000013.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000013.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000013.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000013.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000013.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00055"
+      ],
+      "base_group_ids": [
+        "coco_val_00055"
+      ],
+      "resolution": [
+        480,
+        640
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000013_s1_color_edit.png",
+          "area_px": 1126,
+          "area_ratio": 0.003665,
+          "bbox": [
+            55,
+            290,
+            123,
+            33
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "hue",
+          "mean_delta_E": 12.69,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000013_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000013_s2_color_edit.png",
+          "area_px": 10689,
+          "area_ratio": 0.034795,
+          "bbox": [
+            212,
+            201,
+            98,
+            191
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 18.84,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000013_s2_color_edit.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000014",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000014.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000014.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000014.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000014.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000014.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000014.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_05_sub_01"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_05"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "gamma_1.021"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000015",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000015.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000015.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000015.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000015.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000015.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000015.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_48"
+      ],
+      "base_group_ids": [
+        "coverage_48"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000015_s1_removal.png",
+          "area_px": 60798,
+          "area_ratio": 0.08783,
+          "bbox": [
+            448,
+            285,
+            272,
+            244
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000015_s1_removal.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000015_s2_color_edit.png",
+          "area_px": 15891,
+          "area_ratio": 0.022956,
+          "bbox": [
+            0,
+            653,
+            134,
+            131
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edit_kind": "hue",
+          "mean_delta_E": 37.15,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000015_s2_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000016",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000016.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000016.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000016.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000016.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000016.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000016.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_11_sub_03"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_11"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 4,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000016_s1_color_edit.png",
+          "area_px": 8247,
+          "area_ratio": 0.011914,
+          "bbox": [
+            450,
+            0,
+            81,
+            137
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edit_kind": "hue",
+          "mean_delta_E": 17.22,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000016_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_rot",
+          "pair_id": "mmid2_000016_cm_s2",
+          "transform": {
+            "dx": 158,
+            "dy": 239,
+            "angle_deg": -12.94,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000016_s2_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000016_s2_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000016_s2_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000016_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000016_s2_copy_move_src.png",
+              "area_px": 13171,
+              "area_ratio": 0.019027,
+              "bbox": [
+                356,
+                278,
+                78,
+                224
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000016_s2_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000016_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000016_s2_copy_move_tgt.png",
+              "area_px": 11048,
+              "area_ratio": 0.01596,
+              "bbox": [
+                514,
+                517,
+                78,
+                189
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000016_s2_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            356,
+            278,
+            78,
+            224
+          ],
+          "target_bbox": [
+            514,
+            517,
+            78,
+            189
+          ],
+          "area_px": 11048,
+          "area_ratio": 0.01596,
+          "bbox": [
+            514,
+            517,
+            78,
+            189
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000016_s2_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000016_s2_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000016_s2_copy_move_tgt.png"
+        },
+        {
+          "step": 3,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000016_s3_removal.png",
+          "area_px": 1181,
+          "area_ratio": 0.001706,
+          "bbox": [
+            318,
+            7,
+            44,
+            64
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000016_s3_removal.png"
+        },
+        {
+          "step": 4,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000016_s4_removal.png",
+          "area_px": 849,
+          "area_ratio": 0.001226,
+          "bbox": [
+            490,
+            807,
+            55,
+            25
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000016_s4_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000017",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000017.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000017.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000017.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000017.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000017.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000017.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00028"
+      ],
+      "base_group_ids": [
+        "coco_val_00028"
+      ],
+      "resolution": [
+        640,
+        480
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000018",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000018.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000018.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000018.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000018.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000018.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000018.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_17_sub_02",
+        "coco_val_00029",
+        "coco_val_00040"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_17",
+        "coco_val_00029",
+        "coco_val_00040"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000018_s1_splicing.png",
+          "area_px": 4196,
+          "area_ratio": 0.006062,
+          "bbox": [
+            554,
+            403,
+            104,
+            55
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00029",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000018_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000018_s2_splicing.png",
+          "area_px": 35358,
+          "area_ratio": 0.051079,
+          "bbox": [
+            181,
+            559,
+            466,
+            137
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00040",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000018_s2_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000019",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000019.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000019.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000019.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000019.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000019.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000019.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00020"
+      ],
+      "base_group_ids": [
+        "coco_val_00020"
+      ],
+      "resolution": [
+        640,
+        429
+      ],
+      "num_edits": 4,
+      "has_overlap": true,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000019_s1_color_edit.png",
+          "area_px": 3809,
+          "area_ratio": 0.013873,
+          "bbox": [
+            262,
+            173,
+            115,
+            119
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 17.95,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000019_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000019_s2_removal.png",
+          "area_px": 10035,
+          "area_ratio": 0.036549,
+          "bbox": [
+            289,
+            203,
+            129,
+            99
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000019_s2_removal.png"
+        },
+        {
+          "step": 3,
+          "type": "color_edit",
+          "mechanism": "color_saturation",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000019_s3_color_edit.png",
+          "area_px": 822,
+          "area_ratio": 0.002994,
+          "bbox": [
+            456,
+            64,
+            25,
+            60
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "saturation",
+          "mean_delta_E": 12.26,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000019_s3_color_edit.png"
+        },
+        {
+          "step": 4,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_only",
+          "pair_id": "mmid2_000019_cm_s4",
+          "transform": {
+            "dx": 534,
+            "dy": 81,
+            "angle_deg": 0.0,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000019_s4_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000019_s4_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000019_s4_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000019_cm_s4",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000019_s4_copy_move_src.png",
+              "area_px": 801,
+              "area_ratio": 0.002917,
+              "bbox": [
+                0,
+                90,
+                18,
+                82
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000019_s4_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000019_cm_s4",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000019_s4_copy_move_tgt.png",
+              "area_px": 801,
+              "area_ratio": 0.002917,
+              "bbox": [
+                534,
+                171,
+                18,
+                82
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000019_s4_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            0,
+            90,
+            18,
+            82
+          ],
+          "target_bbox": [
+            534,
+            171,
+            18,
+            82
+          ],
+          "area_px": 801,
+          "area_ratio": 0.002917,
+          "bbox": [
+            534,
+            171,
+            18,
+            82
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000019_s4_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000019_s4_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000019_s4_copy_move_tgt.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000020",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000020.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000020.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000020.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000020.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000020.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000020.png",
+      "source_domain": "columbia_au",
+      "camera_model": "kodakdcs330",
+      "is_ood": true,
+      "base_source_ids": [
+        "columbia_kodakdcs330_01_sub_01",
+        "coco_val_00002"
+      ],
+      "base_group_ids": [
+        "columbia_kodakdcs330_01",
+        "coco_val_00002"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000020_s1_splicing.png",
+          "area_px": 1283,
+          "area_ratio": 0.001853,
+          "bbox": [
+            310,
+            507,
+            42,
+            36
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00002",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000020_s1_splicing.png"
+        }
+      ],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000021",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000021.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000021.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000021.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000021.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000021.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000021.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00011"
+      ],
+      "base_group_ids": [
+        "coco_val_00011"
+      ],
+      "resolution": [
+        360,
+        640
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000021_s1_removal.png",
+          "area_px": 17422,
+          "area_ratio": 0.075616,
+          "bbox": [
+            138,
+            293,
+            176,
+            210
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000021_s1_removal.png"
+        },
+        {
+          "step": 2,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_only",
+          "pair_id": "mmid2_000021_cm_s2",
+          "transform": {
+            "dx": 236,
+            "dy": -211,
+            "angle_deg": 0.0,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000021_s2_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000021_s2_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000021_s2_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000021_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000021_s2_copy_move_src.png",
+              "area_px": 5657,
+              "area_ratio": 0.024553,
+              "bbox": [
+                29,
+                492,
+                74,
+                136
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000021_s2_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000021_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000021_s2_copy_move_tgt.png",
+              "area_px": 5657,
+              "area_ratio": 0.024553,
+              "bbox": [
+                265,
+                281,
+                74,
+                136
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000021_s2_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            29,
+            492,
+            74,
+            136
+          ],
+          "target_bbox": [
+            265,
+            281,
+            74,
+            136
+          ],
+          "area_px": 5657,
+          "area_ratio": 0.024553,
+          "bbox": [
+            265,
+            281,
+            74,
+            136
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000021_s2_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000021_s2_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000021_s2_copy_move_tgt.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000022",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000022.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000022.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000022.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000022.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000022.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000022.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_18",
+        "coco_val_00023"
+      ],
+      "base_group_ids": [
+        "coverage_18",
+        "coco_val_00023"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "gamma_0.969"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000022_s1_color_edit.png",
+          "area_px": 9436,
+          "area_ratio": 0.013631,
+          "bbox": [
+            555,
+            359,
+            105,
+            119
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 21.09,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000022_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000022_s2_splicing.png",
+          "area_px": 1838,
+          "area_ratio": 0.002655,
+          "bbox": [
+            517,
+            29,
+            39,
+            58
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00023",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000022_s2_splicing.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000023",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000023.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000023.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000023.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000023.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000023.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000023.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_32_sub_02"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_32"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000024",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000024.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000024.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000024.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000024.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000024.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000024.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_47"
+      ],
+      "base_group_ids": [
+        "coverage_47"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000025",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000025.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000025.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000025.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000025.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000025.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000025.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_39"
+      ],
+      "base_group_ids": [
+        "coverage_39"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000026",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000026.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000026.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000026.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000026.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000026.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000026.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00027",
+        "coco_val_00048"
+      ],
+      "base_group_ids": [
+        "coco_val_00027",
+        "coco_val_00048"
+      ],
+      "resolution": [
+        640,
+        426
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_saturation",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000026_s1_color_edit.png",
+          "area_px": 3965,
+          "area_ratio": 0.014543,
+          "bbox": [
+            495,
+            378,
+            101,
+            48
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edit_kind": "saturation",
+          "mean_delta_E": 20.65,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000026_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000026_s2_splicing.png",
+          "area_px": 3574,
+          "area_ratio": 0.013109,
+          "bbox": [
+            532,
+            341,
+            82,
+            72
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            1
+          ],
+          "donor_source_id": "coco_val_00048",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000026_s2_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000027",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000027.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000027.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000027.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000027.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000027.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000027.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_5"
+      ],
+      "base_group_ids": [
+        "coverage_5"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_saturation",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000027_s1_color_edit.png",
+          "area_px": 2614,
+          "area_ratio": 0.003776,
+          "bbox": [
+            787,
+            503,
+            45,
+            81
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "saturation",
+          "mean_delta_E": 34.05,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000027_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_only",
+          "pair_id": "mmid2_000027_cm_s2",
+          "transform": {
+            "dx": -349,
+            "dy": -13,
+            "angle_deg": 0.0,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000027_s2_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000027_s2_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000027_s2_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000027_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000027_s2_copy_move_src.png",
+              "area_px": 103965,
+              "area_ratio": 0.15019,
+              "bbox": [
+                502,
+                163,
+                238,
+                462
+              ],
+              "scale_tier": "large",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000027_s2_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000027_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000027_s2_copy_move_tgt.png",
+              "area_px": 103965,
+              "area_ratio": 0.15019,
+              "bbox": [
+                153,
+                150,
+                238,
+                462
+              ],
+              "scale_tier": "large",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000027_s2_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            502,
+            163,
+            238,
+            462
+          ],
+          "target_bbox": [
+            153,
+            150,
+            238,
+            462
+          ],
+          "area_px": 103965,
+          "area_ratio": 0.15019,
+          "bbox": [
+            153,
+            150,
+            238,
+            462
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000027_s2_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000027_s2_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000027_s2_copy_move_tgt.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000028",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000028.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000028.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000028.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000028.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000028.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000028.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_17_sub_01"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_17"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_rot",
+          "pair_id": "mmid2_000028_cm_s1",
+          "transform": {
+            "dx": 302,
+            "dy": -377,
+            "angle_deg": 10.39,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000028_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000028_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000028_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000028_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000028_s1_copy_move_src.png",
+              "area_px": 6624,
+              "area_ratio": 0.009569,
+              "bbox": [
+                0,
+                705,
+                118,
+                127
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000028_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000028_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000028_s1_copy_move_tgt.png",
+              "area_px": 6315,
+              "area_ratio": 0.009123,
+              "bbox": [
+                302,
+                328,
+                102,
+                127
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000028_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            0,
+            705,
+            118,
+            127
+          ],
+          "target_bbox": [
+            302,
+            328,
+            102,
+            127
+          ],
+          "area_px": 6315,
+          "area_ratio": 0.009123,
+          "bbox": [
+            302,
+            328,
+            102,
+            127
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000028_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000028_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000028_s1_copy_move_tgt.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000029",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000029.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000029.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000029.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000029.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000029.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000029.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_20_sub_01"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_20"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000029_s1_removal.png",
+          "area_px": 34228,
+          "area_ratio": 0.049446,
+          "bbox": [
+            0,
+            688,
+            355,
+            144
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000029_s1_removal.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000030",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000030.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000030.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000030.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000030.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000030.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000030.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00032"
+      ],
+      "base_group_ids": [
+        "coco_val_00032"
+      ],
+      "resolution": [
+        640,
+        427
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000031",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000031.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000031.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000031.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000031.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000031.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000031.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_26_sub_02"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_26"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000032",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000032.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000032.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000032.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000032.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000032.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000032.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canong3",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canong3_08_sub_01",
+        "coco_val_00034"
+      ],
+      "base_group_ids": [
+        "columbia_canong3_08",
+        "coco_val_00034"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "gamma_1.042"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000032_s1_removal.png",
+          "area_px": 320351,
+          "area_ratio": 0.462785,
+          "bbox": [
+            0,
+            0,
+            832,
+            505
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000032_s1_removal.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000032_s2_splicing.png",
+          "area_px": 2059,
+          "area_ratio": 0.002974,
+          "bbox": [
+            99,
+            698,
+            32,
+            78
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00034",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000032_s2_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000033",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000033.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000033.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000033.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000033.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000033.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000033.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_28"
+      ],
+      "base_group_ids": [
+        "coverage_28"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000034",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000034.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000034.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000034.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000034.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000034.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000034.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_35_sub_03"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_35"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000034_s1_color_edit.png",
+          "area_px": 2037,
+          "area_ratio": 0.002943,
+          "bbox": [
+            272,
+            764,
+            37,
+            68
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 21.09,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000034_s1_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000035",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000035.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000035.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000035.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000035.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000035.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000035.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_48",
+        "coco_val_00057"
+      ],
+      "base_group_ids": [
+        "coverage_48",
+        "coco_val_00057"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000035_s1_splicing.png",
+          "area_px": 89438,
+          "area_ratio": 0.129204,
+          "bbox": [
+            234,
+            116,
+            528,
+            547
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [
+            2
+          ],
+          "donor_source_id": "coco_val_00057",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000035_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000035_s2_color_edit.png",
+          "area_px": 83372,
+          "area_ratio": 0.120441,
+          "bbox": [
+            234,
+            117,
+            528,
+            546
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 11.81,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000035_s2_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000036",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000036.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000036.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000036.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000036.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000036.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000036.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": true,
+      "base_source_ids": [
+        "coverage_14"
+      ],
+      "base_group_ids": [
+        "coverage_14"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000036_s1_color_edit.png",
+          "area_px": 4035,
+          "area_ratio": 0.005829,
+          "bbox": [
+            662,
+            133,
+            38,
+            156
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edit_kind": "hue",
+          "mean_delta_E": 18.5,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000036_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "cv2_ns",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000036_s2_removal.png",
+          "area_px": 4528,
+          "area_ratio": 0.006541,
+          "bbox": [
+            620,
+            232,
+            139,
+            43
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000036_s2_removal.png"
+        }
+      ],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000037",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000037.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000037.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000037.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000037.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000037.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000037.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00028",
+        "coco_val_00049"
+      ],
+      "base_group_ids": [
+        "coco_val_00028",
+        "coco_val_00049"
+      ],
+      "resolution": [
+        640,
+        480
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000037_s1_splicing.png",
+          "area_px": 988,
+          "area_ratio": 0.003216,
+          "bbox": [
+            197,
+            56,
+            70,
+            25
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00049",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000037_s1_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000038",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000038.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000038.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000038.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000038.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000038.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000038.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00050"
+      ],
+      "base_group_ids": [
+        "coco_val_00050"
+      ],
+      "resolution": [
+        357,
+        500
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_only",
+          "pair_id": "mmid2_000038_cm_s1",
+          "transform": {
+            "dx": -161,
+            "dy": 8,
+            "angle_deg": 0.0,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000038_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s1_copy_move_src.png",
+              "area_px": 566,
+              "area_ratio": 0.003171,
+              "bbox": [
+                322,
+                182,
+                16,
+                46
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000038_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s1_copy_move_tgt.png",
+              "area_px": 566,
+              "area_ratio": 0.003171,
+              "bbox": [
+                161,
+                190,
+                16,
+                46
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            322,
+            182,
+            16,
+            46
+          ],
+          "target_bbox": [
+            161,
+            190,
+            16,
+            46
+          ],
+          "area_px": 566,
+          "area_ratio": 0.003171,
+          "bbox": [
+            161,
+            190,
+            16,
+            46
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s1_copy_move_tgt.png"
+        },
+        {
+          "step": 2,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_only",
+          "pair_id": "mmid2_000038_cm_s2",
+          "transform": {
+            "dx": -97,
+            "dy": -125,
+            "angle_deg": 0.0,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s2_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s2_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s2_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000038_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s2_copy_move_src.png",
+              "area_px": 8502,
+              "area_ratio": 0.04763,
+              "bbox": [
+                118,
+                306,
+                87,
+                189
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s2_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000038_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000038_s2_copy_move_tgt.png",
+              "area_px": 8502,
+              "area_ratio": 0.04763,
+              "bbox": [
+                21,
+                181,
+                87,
+                189
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s2_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            118,
+            306,
+            87,
+            189
+          ],
+          "target_bbox": [
+            21,
+            181,
+            87,
+            189
+          ],
+          "area_px": 8502,
+          "area_ratio": 0.04763,
+          "bbox": [
+            21,
+            181,
+            87,
+            189
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s2_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s2_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000038_s2_copy_move_tgt.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000039",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000039.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000039.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000039.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000039.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000039.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000039.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_20_sub_01",
+        "coco_val_00031"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_20",
+        "coco_val_00031"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000039_s1_splicing.png",
+          "area_px": 1098,
+          "area_ratio": 0.001586,
+          "bbox": [
+            754,
+            708,
+            28,
+            59
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00031",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000039_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_saturation",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000039_s2_color_edit.png",
+          "area_px": 2567,
+          "area_ratio": 0.003708,
+          "bbox": [
+            16,
+            723,
+            26,
+            109
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "saturation",
+          "mean_delta_E": 13.4,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000039_s2_color_edit.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000040",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000040.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000040.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000040.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000040.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000040.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000040.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00062",
+        "coco_val_00010"
+      ],
+      "base_group_ids": [
+        "coco_val_00062",
+        "coco_val_00010"
+      ],
+      "resolution": [
+        640,
+        480
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000040_s1_splicing.png",
+          "area_px": 1027,
+          "area_ratio": 0.003343,
+          "bbox": [
+            39,
+            257,
+            35,
+            40
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00010",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000040_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000040_s2_removal.png",
+          "area_px": 693,
+          "area_ratio": 0.002256,
+          "bbox": [
+            115,
+            199,
+            26,
+            42
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000040_s2_removal.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000041",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000041.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000041.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000041.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000041.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000041.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000041.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00033",
+        "coco_val_00011"
+      ],
+      "base_group_ids": [
+        "coco_val_00033",
+        "coco_val_00011"
+      ],
+      "resolution": [
+        480,
+        640
+      ],
+      "num_edits": 3,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000041_s1_splicing.png",
+          "area_px": 13586,
+          "area_ratio": 0.044225,
+          "bbox": [
+            93,
+            255,
+            158,
+            189
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00011",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000041_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000041_s2_removal.png",
+          "area_px": 326,
+          "area_ratio": 0.001061,
+          "bbox": [
+            68,
+            459,
+            30,
+            14
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000041_s2_removal.png"
+        },
+        {
+          "step": 3,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000041_s3_splicing.png",
+          "area_px": 2551,
+          "area_ratio": 0.008304,
+          "bbox": [
+            362,
+            332,
+            43,
+            99
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00011",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000041_s3_splicing.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000042",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000042.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000042.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000042.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000042.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000042.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000042.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": true,
+      "base_source_ids": [
+        "coverage_14"
+      ],
+      "base_group_ids": [
+        "coverage_14"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "gamma_0.999"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_flip_rot",
+          "pair_id": "mmid2_000042_cm_s1",
+          "transform": {
+            "dx": -186,
+            "dy": 506,
+            "angle_deg": 25.17,
+            "scale": 1.0,
+            "flipped": true
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000042_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000042_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000042_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000042_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000042_s1_copy_move_src.png",
+              "area_px": 4109,
+              "area_ratio": 0.005936,
+              "bbox": [
+                711,
+                0,
+                121,
+                45
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000042_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000042_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000042_s1_copy_move_tgt.png",
+              "area_px": 2854,
+              "area_ratio": 0.004123,
+              "bbox": [
+                525,
+                506,
+                102,
+                45
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000042_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            711,
+            0,
+            121,
+            45
+          ],
+          "target_bbox": [
+            525,
+            506,
+            102,
+            45
+          ],
+          "area_px": 2854,
+          "area_ratio": 0.004123,
+          "bbox": [
+            525,
+            506,
+            102,
+            45
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000042_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000042_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000042_s1_copy_move_tgt.png"
+        }
+      ],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000043",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000043.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000043.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000043.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000043.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000043.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000043.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_32_sub_01",
+        "coco_val_00045"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_32",
+        "coco_val_00045"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 3,
+      "has_overlap": true,
+      "global_postproc": [
+        "gamma_0.992"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000043_s1_removal.png",
+          "area_px": 45587,
+          "area_ratio": 0.065856,
+          "bbox": [
+            501,
+            0,
+            124,
+            832
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000043_s1_removal.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000043_s2_color_edit.png",
+          "area_px": 45587,
+          "area_ratio": 0.065856,
+          "bbox": [
+            501,
+            0,
+            124,
+            832
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 19.43,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000043_s2_color_edit.png"
+        },
+        {
+          "step": 3,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000043_s3_splicing.png",
+          "area_px": 2646,
+          "area_ratio": 0.003822,
+          "bbox": [
+            104,
+            511,
+            67,
+            53
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00045",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000043_s3_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000044",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000044.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000044.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000044.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000044.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000044.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000044.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_38"
+      ],
+      "base_group_ids": [
+        "coverage_38"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000045",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000045.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000045.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000045.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000045.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000045.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000045.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_20"
+      ],
+      "base_group_ids": [
+        "coverage_20"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000045_s1_removal.png",
+          "area_px": 24664,
+          "area_ratio": 0.03563,
+          "bbox": [
+            594,
+            531,
+            128,
+            301
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000045_s1_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000046",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000046.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000046.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000046.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000046.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000046.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000046.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00058"
+      ],
+      "base_group_ids": [
+        "coco_val_00058"
+      ],
+      "resolution": [
+        500,
+        375
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000047",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000047.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000047.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000047.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000047.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000047.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000047.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_40",
+        "coco_val_00017"
+      ],
+      "base_group_ids": [
+        "coverage_40",
+        "coco_val_00017"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "gamma_1.019"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000047_s1_color_edit.png",
+          "area_px": 4986,
+          "area_ratio": 0.007203,
+          "bbox": [
+            128,
+            0,
+            44,
+            118
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edit_kind": "hue",
+          "mean_delta_E": 23.99,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000047_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000047_s2_splicing.png",
+          "area_px": 5707,
+          "area_ratio": 0.008244,
+          "bbox": [
+            170,
+            228,
+            166,
+            81
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00017",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000047_s2_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000048",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000048.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000048.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000048.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000048.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000048.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000048.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_17_sub_03"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_17"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000048_s1_color_edit.png",
+          "area_px": 48889,
+          "area_ratio": 0.070626,
+          "bbox": [
+            512,
+            268,
+            320,
+            294
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 24.55,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000048_s1_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000049",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000049.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000049.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000049.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000049.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000049.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000049.png",
+      "source_domain": "columbia_au",
+      "camera_model": "nikond70",
+      "is_ood": true,
+      "base_source_ids": [
+        "columbia_nikond70_08_sub_02"
+      ],
+      "base_group_ids": [
+        "columbia_nikond70_08"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000050",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000050.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000050.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000050.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000050.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000050.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000050.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00021",
+        "coco_val_00010"
+      ],
+      "base_group_ids": [
+        "coco_val_00021",
+        "coco_val_00010"
+      ],
+      "resolution": [
+        640,
+        427
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000050_s1_splicing.png",
+          "area_px": 909,
+          "area_ratio": 0.003326,
+          "bbox": [
+            238,
+            168,
+            27,
+            60
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00010",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000050_s1_splicing.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000051",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000051.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000051.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000051.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000051.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000051.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000051.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_26_sub_03"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_26"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_rot",
+          "pair_id": "mmid2_000051_cm_s1",
+          "transform": {
+            "dx": 541,
+            "dy": 310,
+            "angle_deg": -7.16,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000051_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000051_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000051_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000051_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000051_s1_copy_move_src.png",
+              "area_px": 11446,
+              "area_ratio": 0.016535,
+              "bbox": [
+                33,
+                76,
+                105,
+                139
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000051_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000051_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000051_s1_copy_move_tgt.png",
+              "area_px": 11172,
+              "area_ratio": 0.016139,
+              "bbox": [
+                574,
+                386,
+                105,
+                132
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000051_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            33,
+            76,
+            105,
+            139
+          ],
+          "target_bbox": [
+            574,
+            386,
+            105,
+            132
+          ],
+          "area_px": 11172,
+          "area_ratio": 0.016139,
+          "bbox": [
+            574,
+            386,
+            105,
+            132
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000051_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000051_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000051_s1_copy_move_tgt.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000052",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000052.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000052.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000052.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000052.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000052.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000052.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00044"
+      ],
+      "base_group_ids": [
+        "coco_val_00044"
+      ],
+      "resolution": [
+        480,
+        640
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "gamma_1.004"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000052_s1_color_edit.png",
+          "area_px": 3904,
+          "area_ratio": 0.012708,
+          "bbox": [
+            254,
+            371,
+            89,
+            72
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 19.53,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000052_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000052_s2_color_edit.png",
+          "area_px": 3901,
+          "area_ratio": 0.012699,
+          "bbox": [
+            254,
+            371,
+            89,
+            72
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edit_kind": "hue",
+          "mean_delta_E": 20.76,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000052_s2_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000053",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000053.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000053.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000053.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000053.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000053.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000053.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_28"
+      ],
+      "base_group_ids": [
+        "coverage_28"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000053_s1_removal.png",
+          "area_px": 49030,
+          "area_ratio": 0.07083,
+          "bbox": [
+            162,
+            434,
+            253,
+            249
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000053_s1_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000054",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000054.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000054.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000054.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000054.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000054.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000054.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00014"
+      ],
+      "base_group_ids": [
+        "coco_val_00014"
+      ],
+      "resolution": [
+        640,
+        480
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000054_s1_removal.png",
+          "area_px": 13117,
+          "area_ratio": 0.042699,
+          "bbox": [
+            427,
+            334,
+            195,
+            89
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000054_s1_removal.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_saturation",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000054_s2_color_edit.png",
+          "area_px": 1926,
+          "area_ratio": 0.00627,
+          "bbox": [
+            291,
+            95,
+            49,
+            49
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edit_kind": "saturation",
+          "mean_delta_E": 16.85,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000054_s2_color_edit.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000055",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000055.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000055.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000055.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000055.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000055.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000055.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00026",
+        "coco_val_00015"
+      ],
+      "base_group_ids": [
+        "coco_val_00026",
+        "coco_val_00015"
+      ],
+      "resolution": [
+        640,
+        484
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "gamma_1.022"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000055_s1_splicing.png",
+          "area_px": 339,
+          "area_ratio": 0.001094,
+          "bbox": [
+            193,
+            408,
+            22,
+            20
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [
+            2
+          ],
+          "donor_source_id": "coco_val_00015",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000055_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000055_s2_removal.png",
+          "area_px": 518,
+          "area_ratio": 0.001672,
+          "bbox": [
+            197,
+            409,
+            25,
+            27
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000055_s2_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000056",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000056.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000056.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000056.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000056.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000056.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000056.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00058"
+      ],
+      "base_group_ids": [
+        "coco_val_00058"
+      ],
+      "resolution": [
+        500,
+        375
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "gamma_1.046"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000057",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000057.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000057.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000057.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000057.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000057.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000057.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_14_sub_01"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_14"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000058",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000058.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000058.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000058.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000058.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000058.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000058.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_23"
+      ],
+      "base_group_ids": [
+        "coverage_23"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_saturation",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000058_s1_color_edit.png",
+          "area_px": 3026,
+          "area_ratio": 0.004371,
+          "bbox": [
+            709,
+            320,
+            67,
+            59
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "saturation",
+          "mean_delta_E": 23.6,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000058_s1_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000059",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000059.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000059.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000059.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000059.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000059.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000059.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_20_sub_03",
+        "coco_val_00020"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_20",
+        "coco_val_00020"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 3,
+      "has_overlap": true,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000059_s1_removal.png",
+          "area_px": 432,
+          "area_ratio": 0.000624,
+          "bbox": [
+            16,
+            445,
+            34,
+            16
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000059_s1_removal.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000059_s2_splicing.png",
+          "area_px": 1145,
+          "area_ratio": 0.001654,
+          "bbox": [
+            14,
+            400,
+            21,
+            98
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [
+            1
+          ],
+          "donor_source_id": "coco_val_00020",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000059_s2_splicing.png"
+        },
+        {
+          "step": 3,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000059_s3_color_edit.png",
+          "area_px": 2753,
+          "area_ratio": 0.003977,
+          "bbox": [
+            552,
+            692,
+            111,
+            31
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "hue",
+          "mean_delta_E": 62.5,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000059_s3_color_edit.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000060",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000060.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000060.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000060.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000060.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000060.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000060.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_23_sub_01",
+        "coco_val_00021"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_23",
+        "coco_val_00021"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "gamma_1.046"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000060_s1_splicing.png",
+          "area_px": 1564,
+          "area_ratio": 0.002259,
+          "bbox": [
+            71,
+            347,
+            46,
+            43
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [
+            2
+          ],
+          "donor_source_id": "coco_val_00021",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000060_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000060_s2_color_edit.png",
+          "area_px": 1564,
+          "area_ratio": 0.002259,
+          "bbox": [
+            71,
+            347,
+            46,
+            43
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edit_kind": "hue",
+          "mean_delta_E": 26.83,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000060_s2_color_edit.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000061",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000061.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000061.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000061.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000061.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000061.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000061.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_53",
+        "coco_val_00063"
+      ],
+      "base_group_ids": [
+        "coverage_53",
+        "coco_val_00063"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000061_s1_splicing.png",
+          "area_px": 82203,
+          "area_ratio": 0.118752,
+          "bbox": [
+            335,
+            193,
+            331,
+            492
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [
+            2
+          ],
+          "donor_source_id": "coco_val_00063",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000061_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_saturation",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000061_s2_color_edit.png",
+          "area_px": 72189,
+          "area_ratio": 0.104286,
+          "bbox": [
+            346,
+            193,
+            320,
+            492
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edit_kind": "saturation",
+          "mean_delta_E": 10.68,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000061_s2_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000062",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000062.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000062.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000062.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000062.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000062.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000062.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_54"
+      ],
+      "base_group_ids": [
+        "coverage_54"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000063",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000063.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000063.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000063.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000063.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000063.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000063.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": true,
+      "base_source_ids": [
+        "coco_val_00001"
+      ],
+      "base_group_ids": [
+        "coco_val_00001"
+      ],
+      "resolution": [
+        640,
+        480
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_rot",
+          "pair_id": "mmid2_000063_cm_s1",
+          "transform": {
+            "dx": 76,
+            "dy": 247,
+            "angle_deg": 21.39,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000063_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000063_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000063_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000063_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000063_s1_copy_move_src.png",
+              "area_px": 31991,
+              "area_ratio": 0.104137,
+              "bbox": [
+                175,
+                0,
+                262,
+                222
+              ],
+              "scale_tier": "large",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000063_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000063_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000063_s1_copy_move_tgt.png",
+              "area_px": 30286,
+              "area_ratio": 0.098587,
+              "bbox": [
+                251,
+                247,
+                259,
+                222
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000063_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            175,
+            0,
+            262,
+            222
+          ],
+          "target_bbox": [
+            251,
+            247,
+            259,
+            222
+          ],
+          "area_px": 30286,
+          "area_ratio": 0.098587,
+          "bbox": [
+            251,
+            247,
+            259,
+            222
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000063_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000063_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000063_s1_copy_move_tgt.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "sd_inpaint",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000063_s2_removal.png",
+          "area_px": 2995,
+          "area_ratio": 0.009749,
+          "bbox": [
+            40,
+            96,
+            63,
+            67
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000063_s2_removal.png"
+        }
+      ],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000064",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000064.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000064.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000064.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000064.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000064.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000064.png",
+      "source_domain": "columbia_au",
+      "camera_model": "nikond70",
+      "is_ood": true,
+      "base_source_ids": [
+        "columbia_nikond70_05_sub_02"
+      ],
+      "base_group_ids": [
+        "columbia_nikond70_05"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_flip_rot",
+          "pair_id": "mmid2_000064_cm_s1",
+          "transform": {
+            "dx": -20,
+            "dy": -554,
+            "angle_deg": 29.22,
+            "scale": 1.0,
+            "flipped": true
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000064_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s1_copy_move_src.png",
+              "area_px": 2609,
+              "area_ratio": 0.003769,
+              "bbox": [
+                489,
+                726,
+                80,
+                35
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000064_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s1_copy_move_tgt.png",
+              "area_px": 1975,
+              "area_ratio": 0.002853,
+              "bbox": [
+                469,
+                172,
+                79,
+                35
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            489,
+            726,
+            80,
+            35
+          ],
+          "target_bbox": [
+            469,
+            172,
+            79,
+            35
+          ],
+          "area_px": 1975,
+          "area_ratio": 0.002853,
+          "bbox": [
+            469,
+            172,
+            79,
+            35
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s1_copy_move_tgt.png"
+        },
+        {
+          "step": 2,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_rot",
+          "pair_id": "mmid2_000064_cm_s2",
+          "transform": {
+            "dx": -376,
+            "dy": 130,
+            "angle_deg": 16.79,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s2_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s2_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s2_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000064_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s2_copy_move_src.png",
+              "area_px": 22344,
+              "area_ratio": 0.032279,
+              "bbox": [
+                431,
+                237,
+                169,
+                143
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s2_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000064_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000064_s2_copy_move_tgt.png",
+              "area_px": 20471,
+              "area_ratio": 0.029573,
+              "bbox": [
+                55,
+                367,
+                169,
+                143
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s2_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            431,
+            237,
+            169,
+            143
+          ],
+          "target_bbox": [
+            55,
+            367,
+            169,
+            143
+          ],
+          "area_px": 20471,
+          "area_ratio": 0.029573,
+          "bbox": [
+            55,
+            367,
+            169,
+            143
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s2_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s2_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000064_s2_copy_move_tgt.png"
+        }
+      ],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000065",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000065.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000065.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000065.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000065.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000065.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000065.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": true,
+      "base_source_ids": [
+        "coco_val_00008"
+      ],
+      "base_group_ids": [
+        "coco_val_00008"
+      ],
+      "resolution": [
+        426,
+        640
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000066",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000066.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000066.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000066.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000066.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000066.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000066.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_4",
+        "coco_val_00048"
+      ],
+      "base_group_ids": [
+        "coverage_4",
+        "coco_val_00048"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 3,
+      "has_overlap": false,
+      "global_postproc": [
+        "gamma_0.961"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000066_s1_splicing.png",
+          "area_px": 4462,
+          "area_ratio": 0.006446,
+          "bbox": [
+            444,
+            197,
+            92,
+            80
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00048",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000066_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_scale",
+          "pair_id": "mmid2_000066_cm_s2",
+          "transform": {
+            "dx": 150,
+            "dy": 388,
+            "angle_deg": 0.0,
+            "scale": 0.83,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000066_s2_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000066_s2_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000066_s2_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000066_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000066_s2_copy_move_src.png",
+              "area_px": 34221,
+              "area_ratio": 0.049436,
+              "bbox": [
+                13,
+                0,
+                243,
+                152
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000066_s2_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000066_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000066_s2_copy_move_tgt.png",
+              "area_px": 23506,
+              "area_ratio": 0.033957,
+              "bbox": [
+                163,
+                388,
+                201,
+                126
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000066_s2_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            13,
+            0,
+            243,
+            152
+          ],
+          "target_bbox": [
+            163,
+            388,
+            201,
+            126
+          ],
+          "area_px": 23506,
+          "area_ratio": 0.033957,
+          "bbox": [
+            163,
+            388,
+            201,
+            126
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000066_s2_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000066_s2_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000066_s2_copy_move_tgt.png"
+        },
+        {
+          "step": 3,
+          "type": "removal",
+          "mechanism": "cv2_telea",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000066_s3_removal.png",
+          "area_px": 35785,
+          "area_ratio": 0.051696,
+          "bbox": [
+            420,
+            0,
+            245,
+            162
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000066_s3_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000067",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000067.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000067.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000067.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000067.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000067.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000067.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_59",
+        "coco_val_00017"
+      ],
+      "base_group_ids": [
+        "coverage_59",
+        "coco_val_00017"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 3,
+      "has_overlap": true,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_scale",
+          "pair_id": "mmid2_000067_cm_s1",
+          "transform": {
+            "dx": 481,
+            "dy": 129,
+            "angle_deg": 0.0,
+            "scale": 0.98,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000067_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000067_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000067_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000067_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000067_s1_copy_move_src.png",
+              "area_px": 77684,
+              "area_ratio": 0.112224,
+              "bbox": [
+                55,
+                223,
+                263,
+                343
+              ],
+              "scale_tier": "large",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000067_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000067_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000067_s1_copy_move_tgt.png",
+              "area_px": 74563,
+              "area_ratio": 0.107715,
+              "bbox": [
+                536,
+                352,
+                257,
+                337
+              ],
+              "scale_tier": "large",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000067_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            55,
+            223,
+            263,
+            343
+          ],
+          "target_bbox": [
+            536,
+            352,
+            257,
+            337
+          ],
+          "area_px": 74563,
+          "area_ratio": 0.107715,
+          "bbox": [
+            536,
+            352,
+            257,
+            337
+          ],
+          "scale_tier": "large",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000067_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000067_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000067_s1_copy_move_tgt.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000067_s2_removal.png",
+          "area_px": 50147,
+          "area_ratio": 0.072443,
+          "bbox": [
+            563,
+            488,
+            269,
+            225
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000067_s2_removal.png"
+        },
+        {
+          "step": 3,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000067_s3_splicing.png",
+          "area_px": 42825,
+          "area_ratio": 0.061866,
+          "bbox": [
+            326,
+            96,
+            157,
+            483
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00017",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000067_s3_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000068",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000068.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000068.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000068.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000068.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000068.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000068.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_17_sub_02"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_17"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 2,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000068_s1_color_edit.png",
+          "area_px": 2186,
+          "area_ratio": 0.003158,
+          "bbox": [
+            614,
+            791,
+            61,
+            41
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "hue",
+          "mean_delta_E": 44.31,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000068_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000068_s2_removal.png",
+          "area_px": 60923,
+          "area_ratio": 0.088011,
+          "bbox": [
+            8,
+            374,
+            145,
+            458
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000068_s2_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000069",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000069.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000069.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000069.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000069.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000069.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000069.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_42",
+        "coco_val_00020"
+      ],
+      "base_group_ids": [
+        "coverage_42",
+        "coco_val_00020"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 3,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000069_s1_color_edit.png",
+          "area_px": 26861,
+          "area_ratio": 0.038804,
+          "bbox": [
+            0,
+            518,
+            147,
+            200
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 19.08,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000069_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000069_s2_splicing.png",
+          "area_px": 1149,
+          "area_ratio": 0.00166,
+          "bbox": [
+            347,
+            666,
+            46,
+            80
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00020",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000069_s2_splicing.png"
+        },
+        {
+          "step": 3,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000069_s3_removal.png",
+          "area_px": 5554,
+          "area_ratio": 0.008023,
+          "bbox": [
+            82,
+            0,
+            60,
+            148
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000069_s3_removal.png"
+        }
+      ],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000070",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000070.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000070.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000070.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000070.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000070.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000070.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00062"
+      ],
+      "base_group_ids": [
+        "coco_val_00062"
+      ],
+      "resolution": [
+        640,
+        480
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [],
+      "split": "val"
+    },
+    {
+      "image_id": "mmid2_000071",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000071.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000071.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000071.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000071.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000071.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000071.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_26_sub_01",
+        "coco_val_00033"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_26",
+        "coco_val_00033"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000071_s1_splicing.png",
+          "area_px": 2161,
+          "area_ratio": 0.003122,
+          "bbox": [
+            211,
+            250,
+            47,
+            47
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00033",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000071_s1_splicing.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000072",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000072.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000072.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000072.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000072.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000072.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000072.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canong3",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canong3_08_sub_03"
+      ],
+      "base_group_ids": [
+        "columbia_canong3_08"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_only",
+          "pair_id": "mmid2_000072_cm_s1",
+          "transform": {
+            "dx": 519,
+            "dy": -344,
+            "angle_deg": 0.0,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000072_s1_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000072_s1_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000072_s1_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000072_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000072_s1_copy_move_src.png",
+              "area_px": 4705,
+              "area_ratio": 0.006797,
+              "bbox": [
+                68,
+                702,
+                82,
+                75
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000072_s1_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000072_cm_s1",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000072_s1_copy_move_tgt.png",
+              "area_px": 4705,
+              "area_ratio": 0.006797,
+              "bbox": [
+                587,
+                358,
+                82,
+                75
+              ],
+              "scale_tier": "small",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000072_s1_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            68,
+            702,
+            82,
+            75
+          ],
+          "target_bbox": [
+            587,
+            358,
+            82,
+            75
+          ],
+          "area_px": 4705,
+          "area_ratio": 0.006797,
+          "bbox": [
+            587,
+            358,
+            82,
+            75
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000072_s1_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000072_s1_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000072_s1_copy_move_tgt.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000073",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000073.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000073.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000073.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000073.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000073.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000073.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_46"
+      ],
+      "base_group_ids": [
+        "coverage_46"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000073_s1_removal.png",
+          "area_px": 26122,
+          "area_ratio": 0.037736,
+          "bbox": [
+            399,
+            184,
+            195,
+            140
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000073_s1_removal.png"
+        }
+      ],
+      "split": "test_in_domain"
+    },
+    {
+      "image_id": "mmid2_000074",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000074.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000074.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000074.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000074.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000074.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000074.png",
+      "source_domain": "columbia_au",
+      "camera_model": "canonxt",
+      "is_ood": false,
+      "base_source_ids": [
+        "columbia_canonxt_05_sub_02",
+        "coco_val_00036"
+      ],
+      "base_group_ids": [
+        "columbia_canonxt_05",
+        "coco_val_00036"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 3,
+      "has_overlap": true,
+      "global_postproc": [
+        "jpeg_q91"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000074_s1_splicing.png",
+          "area_px": 16360,
+          "area_ratio": 0.023634,
+          "bbox": [
+            418,
+            554,
+            237,
+            121
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            2
+          ],
+          "donor_source_id": "coco_val_00036",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000074_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000074_s2_removal.png",
+          "area_px": 17862,
+          "area_ratio": 0.025804,
+          "bbox": [
+            523,
+            561,
+            161,
+            167
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000074_s2_removal.png"
+        },
+        {
+          "step": 3,
+          "type": "copy_move",
+          "mechanism": "copy_move_shift_only",
+          "pair_id": "mmid2_000074_cm_s3",
+          "transform": {
+            "dx": 9,
+            "dy": -420,
+            "angle_deg": 0.0,
+            "scale": 1.0,
+            "flipped": false
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000074_s3_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000074_s3_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000074_s3_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000074_cm_s3",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000074_s3_copy_move_src.png",
+              "area_px": 1919,
+              "area_ratio": 0.002772,
+              "bbox": [
+                686,
+                557,
+                39,
+                54
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000074_s3_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000074_cm_s3",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000074_s3_copy_move_tgt.png",
+              "area_px": 1919,
+              "area_ratio": 0.002772,
+              "bbox": [
+                695,
+                137,
+                39,
+                54
+              ],
+              "scale_tier": "micro",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000074_s3_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            686,
+            557,
+            39,
+            54
+          ],
+          "target_bbox": [
+            695,
+            137,
+            39,
+            54
+          ],
+          "area_px": 1919,
+          "area_ratio": 0.002772,
+          "bbox": [
+            695,
+            137,
+            39,
+            54
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000074_s3_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000074_s3_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000074_s3_copy_move_tgt.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000075",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000075.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000075.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000075.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000075.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000075.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000075.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00047",
+        "coco_val_00026",
+        "coco_val_00015"
+      ],
+      "base_group_ids": [
+        "coco_val_00047",
+        "coco_val_00026",
+        "coco_val_00015"
+      ],
+      "resolution": [
+        550,
+        640
+      ],
+      "num_edits": 4,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_brightness_gamma",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000075_s1_color_edit.png",
+          "area_px": 725,
+          "area_ratio": 0.00206,
+          "bbox": [
+            174,
+            380,
+            82,
+            17
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "brightness_gamma",
+          "mean_delta_E": 14.03,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000075_s1_color_edit.png"
+        },
+        {
+          "step": 2,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000075_s2_splicing.png",
+          "area_px": 4298,
+          "area_ratio": 0.01221,
+          "bbox": [
+            232,
+            250,
+            88,
+            116
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00026",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000075_s2_splicing.png"
+        },
+        {
+          "step": 3,
+          "type": "splicing",
+          "mechanism": "alpha_feather",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000075_s3_splicing.png",
+          "area_px": 1105,
+          "area_ratio": 0.003139,
+          "bbox": [
+            431,
+            535,
+            59,
+            46
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00015",
+          "blending_mode": "alpha",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000075_s3_splicing.png"
+        },
+        {
+          "step": 4,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000075_s4_removal.png",
+          "area_px": 1424,
+          "area_ratio": 0.004045,
+          "bbox": [
+            322,
+            377,
+            88,
+            22
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000075_s4_removal.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000076",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000076.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000076.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000076.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000076.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000076.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000076.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": true,
+      "base_source_ids": [
+        "coco_val_00000"
+      ],
+      "base_group_ids": [
+        "coco_val_00000"
+      ],
+      "resolution": [
+        529,
+        640
+      ],
+      "num_edits": 2,
+      "has_overlap": true,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "removal",
+          "mechanism": "sd_inpaint",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000076_s1_removal.png",
+          "area_px": 7210,
+          "area_ratio": 0.021296,
+          "bbox": [
+            202,
+            233,
+            66,
+            182
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            2
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000076_s1_removal.png"
+        },
+        {
+          "step": 2,
+          "type": "copy_move",
+          "mechanism": "copy_move_flip_rot",
+          "pair_id": "mmid2_000076_cm_s2",
+          "transform": {
+            "dx": 71,
+            "dy": -144,
+            "angle_deg": 10.39,
+            "scale": 1.0,
+            "flipped": true
+          },
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000076_s2_copy_move_tgt.png",
+          "source_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000076_s2_copy_move_src.png",
+          "target_mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000076_s2_copy_move_tgt.png",
+          "roles": {
+            "source": {
+              "role": "source",
+              "pair_id": "mmid2_000076_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000076_s2_copy_move_src.png",
+              "area_px": 10762,
+              "area_ratio": 0.031788,
+              "bbox": [
+                0,
+                500,
+                341,
+                107
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000076_s2_copy_move_src.png"
+            },
+            "target": {
+              "role": "target",
+              "pair_id": "mmid2_000076_cm_s2",
+              "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000076_s2_copy_move_tgt.png",
+              "area_px": 8601,
+              "area_ratio": 0.025405,
+              "bbox": [
+                71,
+                356,
+                320,
+                107
+              ],
+              "scale_tier": "medium",
+              "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000076_s2_copy_move_tgt.png"
+            }
+          },
+          "source_bbox": [
+            0,
+            500,
+            341,
+            107
+          ],
+          "target_bbox": [
+            71,
+            356,
+            320,
+            107
+          ],
+          "area_px": 8601,
+          "area_ratio": 0.025405,
+          "bbox": [
+            71,
+            356,
+            320,
+            107
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000076_s2_copy_move_tgt.png",
+          "source_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000076_s2_copy_move_src.png",
+          "target_edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000076_s2_copy_move_tgt.png"
+        }
+      ],
+      "split": "test_ood"
+    },
+    {
+      "image_id": "mmid2_000077",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000077.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000077.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000077.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000077.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000077.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000077.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_31"
+      ],
+      "base_group_ids": [
+        "coverage_31"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 1,
+      "has_overlap": false,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "color_edit",
+          "mechanism": "color_hue",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000077_s1_color_edit.png",
+          "area_px": 2984,
+          "area_ratio": 0.004311,
+          "bbox": [
+            566,
+            489,
+            72,
+            60
+          ],
+          "scale_tier": "micro",
+          "overlaps_with_steps": [],
+          "edit_kind": "hue",
+          "mean_delta_E": 62.79,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000077_s1_color_edit.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000078",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000078.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000078.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000078.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000078.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000078.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000078.png",
+      "source_domain": "coverage_au",
+      "camera_model": "coverage_cam",
+      "is_ood": false,
+      "base_source_ids": [
+        "coverage_23",
+        "coco_val_00040"
+      ],
+      "base_group_ids": [
+        "coverage_23",
+        "coco_val_00040"
+      ],
+      "resolution": [
+        832,
+        832
+      ],
+      "num_edits": 4,
+      "has_overlap": true,
+      "global_postproc": [
+        "none_lossless"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000078_s1_splicing.png",
+          "area_px": 42202,
+          "area_ratio": 0.060966,
+          "bbox": [
+            102,
+            314,
+            508,
+            149
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            2
+          ],
+          "donor_source_id": "coco_val_00040",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000078_s1_splicing.png"
+        },
+        {
+          "step": 2,
+          "type": "color_edit",
+          "mechanism": "color_saturation",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000078_s2_color_edit.png",
+          "area_px": 41965,
+          "area_ratio": 0.060623,
+          "bbox": [
+            103,
+            315,
+            506,
+            148
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [
+            1
+          ],
+          "edit_kind": "saturation",
+          "mean_delta_E": 19.57,
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000078_s2_color_edit.png"
+        },
+        {
+          "step": 3,
+          "type": "removal",
+          "mechanism": "lama",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000078_s3_removal.png",
+          "area_px": 6611,
+          "area_ratio": 0.00955,
+          "bbox": [
+            199,
+            225,
+            98,
+            86
+          ],
+          "scale_tier": "small",
+          "overlaps_with_steps": [],
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000078_s3_removal.png"
+        },
+        {
+          "step": 4,
+          "type": "splicing",
+          "mechanism": "poisson_blend",
+          "mask_path": "MMID_v2_Dataset/data/masks/steps/mmid2_000078_s4_splicing.png",
+          "area_px": 29467,
+          "area_ratio": 0.042569,
+          "bbox": [
+            207,
+            21,
+            424,
+            124
+          ],
+          "scale_tier": "medium",
+          "overlaps_with_steps": [],
+          "donor_source_id": "coco_val_00040",
+          "blending_mode": "poisson",
+          "edge_path": "MMID_v2_Dataset/data/masks/edges/steps/mmid2_000078_s4_splicing.png"
+        }
+      ],
+      "split": "train"
+    },
+    {
+      "image_id": "mmid2_000079",
+      "image_path": "MMID_v2_Dataset/data/images/clean/mmid2_000079.png",
+      "degraded_path": "MMID_v2_Dataset/data/images/degraded/mmid2_000079.jpg",
+      "composite_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000079.png",
+      "composite_edge_path": "MMID_v2_Dataset/data/masks/edges/composite/mmid2_000079.png",
+      "binary_mask_path": "MMID_v2_Dataset/data/masks/binary/mmid2_000079.png",
+      "multiclass_latest_mask_path": "MMID_v2_Dataset/data/masks/multiclass_latest/mmid2_000079.png",
+      "source_domain": "coco_2017",
+      "camera_model": "coco_wild",
+      "is_ood": false,
+      "base_source_ids": [
+        "coco_val_00051"
+      ],
+      "base_group_ids": [
+        "coco_val_00051"
+      ],
+      "resolution": [
+        640,
+        427
+      ],
+      "num_edits": 0,
+      "has_overlap": false,
+      "global_postproc": [
+        "jpeg_q94"
+      ],
+      "steps": [],
+      "split": "train"
+    }
+  ]
+}

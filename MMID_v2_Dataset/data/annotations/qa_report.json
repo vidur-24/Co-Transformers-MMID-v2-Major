@@ -1,0 +1,35 @@
+{
+  "total_staged": 80,
+  "qa_passed": 80,
+  "qa_failed": 0,
+  "failures": [],
+  "counts_by_cardinality": {
+    "0": 20,
+    "1": 20,
+    "2": 25,
+    "3": 10,
+    "4": 5
+  },
+  "counts_by_domain": {
+    "coco_2017": 28,
+    "columbia_au": 26,
+    "coverage_au": 26
+  },
+  "steps_by_type": {
+    "color_edit": 30,
+    "copy_move": 21,
+    "removal": 30,
+    "splicing": 39
+  },
+  "steps_by_scale_tier": {
+    "large": 9,
+    "medium": 40,
+    "micro": 41,
+    "small": 30
+  },
+  "overlap_samples": 16,
+  "multi_edit_samples": 40,
+  "ground_truth_masks_exported": 80,
+  "ground_truth_composite_edges_exported": 80,
+  "qa_sheets_generated": 80
+}

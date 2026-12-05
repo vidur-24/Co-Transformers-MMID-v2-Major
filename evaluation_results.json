@@ -1,0 +1,14 @@
+[
+  {
+    "dataset": "Columbia",
+    "samples": 30,
+    "f1": 0.8596,
+    "permute_f1": 0.9686
+  },
+  {
+    "dataset": "coverage",
+    "samples": 30,
+    "f1": 0.7957,
+    "permute_f1": 0.8282
+  }
+]
